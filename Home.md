@@ -1,0 +1,7 @@
+Welcome to the Revit-2013-Marco-Test wiki!
+
+Useful link:
+
+1. http://thebuildingcoder.typepad.com/blog/2008/12/polygon-transformation.html
+2. http://thebuildingcoder.typepad.com/blog/2009/07/debug-geometric-form-creation.html
+
