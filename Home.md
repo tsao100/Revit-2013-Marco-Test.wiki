@@ -7,3 +7,7 @@ Useful link:
 3. http://thebuildingcoder.typepad.com/blog/2013/10/determining-a-room-boundary-segment-generating-element.html
 4. https://www.microsoft.com/en-us/download/details.aspx?id=8442
 5. https://www.microsoft.com/en-us/download/confirmation.aspx?id=8279
+
+Panonamio
+
+1. http://pano.autodesk.com/pano.html?url=jpgs/1d4f5e32-3868-4d59-ac39-151f563aea2c
