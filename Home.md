@@ -11,3 +11,4 @@ Useful link:
 Panonamio
 
 1. http://pano.autodesk.com/pano.html?url=jpgs/1d4f5e32-3868-4d59-ac39-151f563aea2c
+2. http://pano.autodesk.com/pano.html?url=jpgs/1d4f5e32-3868-4d59-ac39-151f563aea2c
