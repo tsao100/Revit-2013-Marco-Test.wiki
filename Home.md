@@ -7,6 +7,7 @@ Useful link:
 3. http://thebuildingcoder.typepad.com/blog/2013/10/determining-a-room-boundary-segment-generating-element.html
 4. https://www.microsoft.com/en-us/download/details.aspx?id=8442
 5. https://www.microsoft.com/en-us/download/confirmation.aspx?id=8279
+6. http://thebuildingcoder.typepad.com/blog/2016/12/parameter-definition-overview.html
 
 Panonamio
 
